@@ -2,7 +2,7 @@
 
 **Desenvolvedor Full Stack**
 
-Me chamo Chubby e estudo Ciência da Computação.Estou sempre estudando novas tecnologias e procurando projetos onde eu possa aprender na marra e entregar valor real. Tendo como objetivo crescer na area de desenvolvedor e aplicar conhecimento técnico em projetos práticos."[@Chubby](https://www.instagram.com/chubbys_0)".
+Me chamo Chubby e estudo Ciência da Computação.Estou sempre estudando novas tecnologias e procurando projetos onde eu possa aprender na marra e entregar valor real. Tendo como objetivo crescer na area de desenvolvedor e aplicar conhecimento técnico em projetos práticos."[@Celestino](https://www.instagram.com/chubbys_0)".
 
 ---
 
